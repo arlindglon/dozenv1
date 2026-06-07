@@ -1,0 +1,70 @@
+{
+  "success": true,
+  "model_version": "xgb_v1780818940",
+  "accuracy": 0.3798,
+  "training_spins": 4570,
+  "feature_count": 43,
+  "top_features": {
+    "freq_d3_w5": 0.0472,
+    "last_dozen_is_2": 0.0335,
+    "trans_1-3": 0.0296,
+    "trans_2-2": 0.0279,
+    "trans_1-1": 0.0264,
+    "freq_d3_w20": 0.0259,
+    "freq_d1_w10": 0.0256,
+    "entropy": 0.0253,
+    "oscillation_score": 0.0253,
+    "current_streak": 0.0252,
+    "prev2_dozen_is_3": 0.0252,
+    "freq_d3_w10": 0.0251,
+    "trans_1-2": 0.0251,
+    "gap_d2": 0.025,
+    "trans_3-2": 0.025
+  },
+  "classification_report": {
+    "0": {
+      "precision": 0.38392857142857145,
+      "recall": 0.42857142857142855,
+      "f1-score": 0.4050235478806907,
+      "support": 301.0
+    },
+    "1": {
+      "precision": 0.35766423357664234,
+      "recall": 0.3391003460207612,
+      "f1-score": 0.3481349911190053,
+      "support": 289.0
+    },
+    "2": {
+      "precision": 0.3964285714285714,
+      "recall": 0.37,
+      "f1-score": 0.38275862068965516,
+      "support": 300.0
+    },
+    "accuracy": 0.3797752808988764,
+    "macro avg": {
+      "precision": 0.3793404588112617,
+      "recall": 0.3792239248640632,
+      "f1-score": 0.3786390532297837,
+      "support": 890.0
+    },
+    "weighted avg": {
+      "precision": 0.379613522395754,
+      "recall": 0.3797752808988764,
+      "f1-score": 0.37904571522738983,
+      "support": 890.0
+    }
+  },
+  "hyperparams": {
+    "max_depth": 6,
+    "learning_rate": 0.1,
+    "n_estimators": 100,
+    "objective": "multi:softprob",
+    "num_class": 3,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "min_child_weight": 3,
+    "gamma": 0.1,
+    "reg_alpha": 0.1,
+    "reg_lambda": 1.0
+  }
+}
